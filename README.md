@@ -1,0 +1,1 @@
+# sondaje-decalaj-gen
