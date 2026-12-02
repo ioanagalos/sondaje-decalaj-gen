@@ -1,6 +1,6 @@
 # Percepția tinerilor asupra decalajului de gen în salarii și pensii în România
 
-Proiect la disciplina Sondaje, Facultatea de Cibernetică, Statistică și Informatică Economică, ASE București. Analiza e făcută în JASP și R, pe un chestionar online completat de 128 de tineri de 18-30 de ani, iar estimările lor sunt comparate cu datele oficiale Eurostat.
+Proiect la disciplina Sondaje și Anchete Statistice, Facultatea de Cibernetică, Statistică și Informatică Economică, ASE București. Analiza e făcută în JASP și R, pe un chestionar online completat de 128 de tineri de 18-30 de ani, iar estimările lor sunt comparate cu datele oficiale Eurostat.
 
 Documentul complet, cu proiectarea sondajului, analiza și bibliografia, este în `Proiect_Sondaje_Galos_Ioana.pdf`.
 
